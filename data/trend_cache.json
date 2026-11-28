@@ -469764,7 +469764,7 @@
   "cluster_b382a7ea7a": {
     "topic": "Match of the Day",
     "first_seen_at": "2026-09-19T21:27:23.382637+00:00",
-    "last_seen_at": "2026-11-22T22:43:50.636671+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -469779,6 +469779,10 @@
       },
       {
         "timestamp": "2026-11-22T22:43:50.636671+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -682808,15 +682812,11 @@
   "cluster_44a6b0c6e7": {
     "topic": "Who am I? Plus today's other quizzes",
     "first_seen_at": "2026-10-07T09:08:50.541170+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
-      {
-        "timestamp": "2026-11-15T07:02:50.466672+00:00",
-        "mentions": 1
-      },
       {
         "timestamp": "2026-11-15T14:47:53.905870+00:00",
         "mentions": 1
@@ -682891,6 +682891,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1228320,13 +1228324,17 @@
   "cluster_dc5cb8a4d1": {
     "topic": "UK Championship match schedule, seeds & BBC TV coverage",
     "first_seen_at": "2026-11-24T10:30:17.206701+00:00",
-    "last_seen_at": "2026-11-24T10:30:17.206701+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-24T10:30:17.206701+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1259124,7 +1259132,7 @@
   "cluster_49ee02eaa7": {
     "topic": "Save Up to $100 on Shark Depuffi and FacialPro Glow (2026)",
     "first_seen_at": "2026-11-28T01:30:31.940039+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1259139,6 +1259147,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1260298,7 +1260310,7 @@
   "cluster_9056d49bf3": {
     "topic": "As Microsoft offers buyouts to 60,000, staff turns Satya Nadella's words against him",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1260309,6 +1260321,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1260470,7 +1260486,7 @@
   "cluster_16482e635c": {
     "topic": "India's biggest enemy at Hagley Oval? Poor catching, poorer shot selection",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1260481,6 +1260497,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1260744,7 +1260764,7 @@
   "cluster_4b101aba81": {
     "topic": "Jasprit Bumrah's 274-ball wicket drought tests India's faith in 'Jassi bhai'",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1260755,6 +1260775,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1260846,13 +1260870,17 @@
   "cluster_28f2f8c745": {
     "topic": "Fresh tension erupts at SRFTI as police removes makeshift stage set up by students",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T09:24:17.365121+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T09:24:17.365121+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1260972,13 +1261000,17 @@
   "cluster_72888f40df": {
     "topic": "Bhupen Hazarika: The voice that gave philosophy a song",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T09:24:17.365121+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T09:24:17.365121+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1261252,13 +1261284,17 @@
   "cluster_91e134c471": {
     "topic": "Pond heron found dead in Coimbatore tests positive for avian influenza",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T09:24:17.365121+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T09:24:17.365121+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1261448,7 +1261484,7 @@
   "cluster_bd21b1a013": {
     "topic": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1261459,6 +1261495,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1261522,7 +1261562,7 @@
   "cluster_98505d7506": {
     "topic": "Carly Rae Jepsen's viral hit proves what fans knew all along",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1261533,6 +1261573,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1261586,7 +1261630,7 @@
   "cluster_551580ac26": {
     "topic": "How a football team rebuilt after 19 players died in plane crash",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1261597,6 +1261641,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1261604,7 +1261652,7 @@
   "cluster_be522a94f1": {
     "topic": "Are these three brothers British skiing's next family dynasty?",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1261615,6 +1261663,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1261636,7 +1261688,7 @@
   "cluster_db9b6a5462": {
     "topic": "'It doesn't come from me' - Eckert irked by Southampton jibes at Boro",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1261648,13 +1261700,17 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_a198163995": {
     "topic": "Walmart Promo Codes: 20% Off for November 2026",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 60,
     "velocity": 0.0,
@@ -1261665,6 +1261721,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 6
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 6
       }
     ]
@@ -1261690,7 +1261750,7 @@
   "cluster_1a369f783c": {
     "topic": "'It's just one of those days': India coach defends Pant after 'reckless' dismissal",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1261701,6 +1261761,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1261918,7 +1261982,7 @@
   "cluster_bbdb531e13": {
     "topic": "Kemp helps Perth Scorchers lock in top two finish",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1261929,6 +1261993,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1261936,7 +1262004,7 @@
   "cluster_c44efa9530": {
     "topic": "Outclassed Australia search for answers to keep series alive",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1261947,6 +1262015,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1261954,7 +1262026,7 @@
   "cluster_bcd9e9fdba": {
     "topic": "Clayton reveals Labuschagne backing amid Test switch",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1261965,6 +1262037,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1261972,7 +1262048,7 @@
   "cluster_82a1e17a21": {
     "topic": "'Hope it's not the end' - Lyon given path to India, if he wants it",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1261983,6 +1262059,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262022,7 +1262102,7 @@
   "cluster_0fd2c53e5e": {
     "topic": "I watched every Brighton game at Dortmund - Gross",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1262033,6 +1262113,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262054,7 +1262138,7 @@
   "cluster_131a84868a": {
     "topic": "Karisma Kapoor shows her appearing to hurry away",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1262065,6 +1262149,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262440,7 +1262528,7 @@
   "cluster_0bd86de176": {
     "topic": "T-Mobile Offering Free iPhone 18 Pro, iPad and Apple Watch Bundle for Black Friday",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1262451,6 +1262539,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262458,7 +1262550,7 @@
   "cluster_688c71020b": {
     "topic": "Strong ‘I Play Rocky,’ ‘How to Rob a Bank’ KO and More: Amazon MGM Distribution Head on 2026 Highs and Lows",
     "first_seen_at": "2026-11-28T09:24:17.365121+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1262469,6 +1262561,10 @@
       },
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262536,13 +1262632,17 @@
   "cluster_ce6d3d2df4": {
     "topic": "India, Denmark Agree On 5-Year Green Partnership Roadmap",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262578,13 +1262678,17 @@
   "cluster_bbe226afa7": {
     "topic": "ULFA Leader Gets Life Term 29 Years After Assam Activist's Murder",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262592,7 +1262696,7 @@
   "cluster_27e84b9723": {
     "topic": "Government Confident Of Numbers Plus 'Some Surprises' In Delimitation Vote",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1262600,19 +1262704,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_4a9c7d98c9": {
     "topic": "Sheikh Hasina's Planned Bangladesh Return Induces Fear, Unrest In Hometown",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262746,7 +1262858,7 @@
   "cluster_34c00dca83": {
     "topic": "131st vs 132nd Amendment Bills: What has changed in new delimitation proposal",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 2,
     "highest_trend_score": 78,
     "velocity": 0.0,
@@ -1262754,19 +1262866,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 2
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 2
       }
     ]
   },
   "cluster_25da50f49a": {
     "topic": "‘Pieces of human flesh flying’: Witnesses after Afghanistan blast kills 10",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262802,13 +1262922,17 @@
   "cluster_f6ad5cd399": {
     "topic": "Deepam row: Stalin accuses CM Vijay of 'hiding', questions Cong's silence",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262830,7 +1262954,7 @@
   "cluster_b3336e8073": {
     "topic": "'I feel sorry': Kapil Dev's strong reaction to Mohammed Siraj's continued Test snub",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1262838,19 +1262962,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_b00f32db66": {
     "topic": "Gerrymandering is new buzzword amid delimitation debate: What is it &amp; why is oppn worried",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262914,13 +1263046,17 @@
   "cluster_e95f911b05": {
     "topic": "73 lakh youths yet to register as voters in UP, CEO orders recheck of deleted names",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262928,13 +1263064,17 @@
   "cluster_7c00f15a41": {
     "topic": "14-year-old Jensi Kanabar scripts history, shatters Sania Mirza's 24-year-old record",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262942,13 +1263082,17 @@
   "cluster_163154d7c3": {
     "topic": "Two earthquakes measuring 3.0 &amp; 3.2 strike central California within hours",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262956,13 +1263100,17 @@
   "cluster_0be50b711b": {
     "topic": "Taiwan's ruling DPP loses Taipei mayoral race as KMT retains capital and New Taipei",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262970,13 +1263118,17 @@
   "cluster_1a2822a2d7": {
     "topic": "'Clear who stands on which side': Rahul's veiled attack on allies backing delimitation",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262984,13 +1263136,17 @@
   "cluster_129bda55e8": {
     "topic": "BJP says Rahul has 'super-doctorate in lying' as Congress cries foul over delimitation",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1262998,13 +1263154,17 @@
   "cluster_4507a31361": {
     "topic": "'He should've made efforts': Ex-judge criticises Gavai's letter to Prez on judiciary",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263012,13 +1263172,17 @@
   "cluster_eef03c48aa": {
     "topic": "7000 runs, 108 Tests! Mushfiqur Rahim to retire after England series opener",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263026,13 +1263190,17 @@
   "cluster_d2b927f60f": {
     "topic": "Post-Delimitation: What the new Lok Sabha will look like",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263040,13 +1263208,17 @@
   "cluster_bd52c0a655": {
     "topic": "Govt lines up 3 new Bills: How Day 1 of Special Session is likely to unfold",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263054,13 +1263226,17 @@
   "cluster_5d66bb29ae": {
     "topic": "'Vetrivel, Veeravel': Historic lighting of Deepam, celebrations captured in videos",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263068,13 +1263244,17 @@
   "cluster_2ea534af57": {
     "topic": "'It hasn't impacted selection': Bailey rejects Bancroft's 'blacklisting' claim",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263082,7 +1263262,7 @@
   "cluster_498bd37bab": {
     "topic": "Diljit on bomb threats at Mumbai concert: 'If you are not afraid, can I afford to be?'",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1263090,19 +1263270,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_7a97f8b8f8": {
     "topic": "TMC vs TMC: Abhishek Banerjee accuses rival faction of submitting 'fake affidavits' to EC",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263152,13 +1263340,17 @@
   "cluster_4f8a7b0ab9": {
     "topic": "'Never seen talent like this': Cook wants Sooryavanshi to take Test cricket by storm",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263222,13 +1263414,17 @@
   "cluster_f4755e3bc6": {
     "topic": "'Got ourselves into a hole': DK slams catching as collapse puts follow-on in sight",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263264,13 +1263460,17 @@
   "cluster_f849ec770a": {
     "topic": "SC clears way for Hockey India polls on Dec 5; Dilip Tirkey undecided on re-election",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263334,13 +1263534,17 @@
   "cluster_6a05423cca": {
     "topic": "Bengaluru Police raid 79 spas in East Division, register cases for violations",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263348,13 +1263552,17 @@
   "cluster_58882ea7f6": {
     "topic": "RERA to oversee construction of Indiramma Towers: Ponguleti",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263362,13 +1263570,17 @@
   "cluster_d3ccb9f456": {
     "topic": "Six labourers held for stealing BSNL copper cables worth ₹2.5 lakh",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263376,13 +1263588,17 @@
   "cluster_c45fd64080": {
     "topic": "Cyberabad Moves concludes with call for citizen participation, safer roads and better public transport",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263390,13 +1263606,17 @@
   "cluster_c6332534f4": {
     "topic": "Minister urges officials to expedite ration distribution and curb illegal rice transportation",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263404,13 +1263624,17 @@
   "cluster_d9f2b16adc": {
     "topic": "Develop branch mutts as educational hubs: Minister Satish Jarkiholi",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263418,13 +1263642,17 @@
   "cluster_036be07274": {
     "topic": "Changes in global garment sourcing trend to bring orders to Tiruppur",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263432,13 +1263660,17 @@
   "cluster_4a443af874": {
     "topic": "Chairman of KCCDC to visit Belagavi on Sunday",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263446,13 +1263678,17 @@
   "cluster_db25f575da": {
     "topic": "Fadnavis alleges conspiracy to create instability in India",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263460,7 +1263696,7 @@
   "cluster_f5106f4b59": {
     "topic": "Locals in Uttarakhand oppose relocation of Jageshwar’s ancient sculptures to Delhi; officials says no shifting planned",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1263468,19 +1263704,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_1a0fd44321": {
     "topic": "ASHA workers to continue stir despite CM’s assurance of ₹2,000 honorarium hike",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263586,13 +1263830,17 @@
   "cluster_4ffee7b104": {
     "topic": "Denmark and Europe must build a stronger partnership with India: Rasmussen",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263978,13 +1264226,17 @@
   "cluster_be76530407": {
     "topic": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1263992,13 +1264244,17 @@
   "cluster_3383ffc563": {
     "topic": "Swinney insists Scotland's NHS is safe despite hospital scandal",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264006,7 +1264262,7 @@
   "cluster_63d4fedb79": {
     "topic": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1264014,19 +1264270,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_6a46ec168a": {
     "topic": "The AI-powered race to get GTA 6 onto PC before Rockstar",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264062,13 +1264326,17 @@
   "cluster_4f76226daf": {
     "topic": "Channel 4 executive defends Huw Edwards documentary",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264090,13 +1264358,17 @@
   "cluster_cc71376416": {
     "topic": "This new sports app is designed specifically for women’s sports",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264104,13 +1264376,17 @@
   "cluster_5a75b579b9": {
     "topic": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264118,13 +1264394,17 @@
   "cluster_2c87a7a373": {
     "topic": "7 Pro Tips to Get More Out of the Google Health App",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264132,13 +1264412,17 @@
   "cluster_8c528a0ef7": {
     "topic": "Swift Saw the Secrets of Space Before Falling to Earth",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264146,13 +1264430,17 @@
   "cluster_558f79db7e": {
     "topic": "Dark Matter Might Have Its Own Periodic Table of Invisible Particles",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264160,13 +1264448,17 @@
   "cluster_f23160bf00": {
     "topic": "You can get a Pixel 11 Pro for what flagship phones used to cost",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264174,13 +1264466,17 @@
   "cluster_79757a376e": {
     "topic": "Here’s what other Verge readers bought during Black Friday",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264188,7 +1264484,7 @@
   "cluster_2c746121e4": {
     "topic": "Police reportedly turn water cannons on protesters outside Meta offices in India",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1264196,19 +1264492,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_7aced26124": {
     "topic": "Almost every great Black Friday deal is still happening this weekend",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264272,7 +1264576,7 @@
   "cluster_0b36cb83ca": {
     "topic": "'Best option': Why Pathan and Chopra see Rinku Singh as the right choice to lead KKR",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1264280,19 +1264584,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_7ec46ad09c": {
     "topic": "Ronaldo Jr scores twice and recreates father’s mysterious ‘Mauuu’ celebration",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264314,13 +1264626,17 @@
   "cluster_a043e9f78c": {
     "topic": "What Happened Between Matvei Michkov And Porter Martone That Led To Michkov Being Scratched?",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264328,13 +1264644,17 @@
   "cluster_cbac9f3527": {
     "topic": "Dallas Mavericks Shock Devin Booker's Suns With Stunning Comeback As Phoenix Suffers Its 'Worst Loss' Yet",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264342,13 +1264662,17 @@
   "cluster_1e6ad0e042": {
     "topic": "Florida Golf Course Faces 1,750-Home Threat As New Law Sidelines Residents",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264356,13 +1264680,17 @@
   "cluster_cedd93665f": {
     "topic": "Lakers Face Brutal NBA Cup Exit As Magic Johnson Predicts 'Fantastic' Western Conference Finals Showdown",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264370,7 +1264698,7 @@
   "cluster_0273b273f2": {
     "topic": "Udonis Haslem Takes Aim At Quentin Grimes After Lakers’ Loss To Spurs",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1264378,19 +1264706,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_192ebb66bf": {
     "topic": "LeBron James Sends 76ers Through As Jayson Tatum’s Late Error Hurts Celtics",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264510,13 +1264846,17 @@
   "cluster_89ada70831": {
     "topic": "Naseem and Shamar ruled out of ILT20 with injuries",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264524,7 +1264864,7 @@
   "cluster_51bf05ef83": {
     "topic": "Mushfiqur Rahim to retire from Test cricket in February 2027",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1264532,19 +1264872,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_33af32aab6": {
     "topic": "Bailey: Bancroft's 2021 ball-tampering comments 'never' part of selection",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264608,13 +1264956,17 @@
   "cluster_52f4b83ee1": {
     "topic": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264636,13 +1264988,17 @@
   "cluster_43ed094853": {
     "topic": "Wales 40-10 Japan - highlights",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264678,13 +1265034,17 @@
   "cluster_41e145318e": {
     "topic": "Work in progress but Liverpool find belief again with Iraola",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264720,13 +1265080,17 @@
   "cluster_a58e468441": {
     "topic": "Malayalam director Liju Krishna acquitted in 2022 sexual assault case",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264734,13 +1265098,17 @@
   "cluster_0291c168a2": {
     "topic": "'Hanuman Ansh' director credits online buzz and word of mouth for the film's success",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264748,13 +1265116,17 @@
   "cluster_ca276ae019": {
     "topic": "AR Rahman says 'Rockstar' producer did not like film's music and withheld fees for 8 months",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264762,13 +1265134,17 @@
   "cluster_3b5d18f340": {
     "topic": "Diljit Dosanjh Mumbai concert: Two people test positive for drugs at singer's event",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264776,13 +1265152,17 @@
   "cluster_57c0d8c04f": {
     "topic": "Mona Singh questions Bollywood's sequel craze and obsession with remaking hits",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264790,13 +1265170,17 @@
   "cluster_31824c1a61": {
     "topic": "Mysskin claims 'Train' has better fight scenes than 'Murattu Kaalai'",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264804,13 +1265188,17 @@
   "cluster_9cf6a74841": {
     "topic": "SRK reveals son AbRam introduced him to Gen-Z words like 'aura-farming' and 'mogging'",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264818,13 +1265206,17 @@
   "cluster_89b873db27": {
     "topic": "Ramesh Khanna addresses health concerns after his viral",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264832,13 +1265224,17 @@
   "cluster_0491183077": {
     "topic": "Aditya Dhar says he is a 'Yami PAGLU' in birthday post for Yami Gautam: 'You are my home'",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264846,13 +1265242,17 @@
   "cluster_591fd1c05c": {
     "topic": "Namit Malhotra defends Yash's Ravana amid glorification debate: 'If God himself gave him those boons'",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264860,13 +1265260,17 @@
   "cluster_c98c183974": {
     "topic": "CBFC clearance: Board clears Salman's film without cuts",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264874,13 +1265278,17 @@
   "cluster_44dadc13cc": {
     "topic": "Vishnu Vishal and Mamitha Baiju's 'Irandu Vaanam' locks release date",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264888,7 +1265296,7 @@
   "cluster_f0750ec8e8": {
     "topic": "Javed Akhtar reacts to Salman Khan's 'Teri Sexy Beauty' song: 'Vocabulary has shrunk'",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1264896,19 +1265304,27 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
       }
     ]
   },
   "cluster_4570abee35": {
     "topic": "Hours after Jojo Siwa-Chris Hughes’ breakup news goes viral, singer’s mother shares cryptic post",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264930,7 +1265346,25 @@
   "cluster_c8f3e47f74": {
     "topic": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Continues Its Rule With $22.5 Million as ‘Focker-In-Law’ Makes $10.5 Million on Friday",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 2,
+    "highest_trend_score": 78,
+    "velocity": 0.19,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 2
+      }
+    ]
+  },
+  "cluster_313c82c07c": {
+    "topic": "‘His Weakest Creatures’ Director on Offering Hope to Egyptians With His Feel-Good Crime Comedy, Starring Ahmed Helmy and Hend Sabry",
+    "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
@@ -1264938,19 +1265372,9 @@
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
         "mentions": 1
-      }
-    ]
-  },
-  "cluster_313c82c07c": {
-    "topic": "‘His Weakest Creatures’ Director on Offering Hope to Egyptians With His Feel-Good Crime Comedy, Starring Ahmed Helmy and Hend Sabry",
-    "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "source_count": 1,
-    "highest_trend_score": 50,
-    "velocity": 0.0,
-    "mention_history": [
+      },
       {
-        "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1264958,13 +1265382,17 @@
   "cluster_e97e58cd1b": {
     "topic": "‘Clarissa’ Directing Duo on How Sophie Okonedo and Star-Studded Ensemble Brought Neon’s Lagos-Set ‘Mrs. Dalloway’ Adaptation to Life",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
@@ -1265070,13 +1265498,1683 @@
   "cluster_687b244a01": {
     "topic": "The Ultimate Hollywood Holiday Gift Guide",
     "first_seen_at": "2026-11-28T17:45:04.466555+00:00",
-    "last_seen_at": "2026-11-28T17:45:04.466555+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
     "source_count": 1,
     "highest_trend_score": 50,
     "velocity": 0.0,
     "mention_history": [
       {
         "timestamp": "2026-11-28T17:45:04.466555+00:00",
+        "mentions": 1
+      },
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_6ce3489a2b": {
+    "topic": "Police Trace 1980s Electoral Records In Sonia Gandhi Citizenship Case",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_fa4f4f2197": {
+    "topic": "\"To See How Serious It Is\": After Netanyahu's Coalition Offer, Eisenkot Ready For Talks",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_e069676860": {
+    "topic": "DMK MP Says Backing BJP On Delimitation Does Not Mean A New Alliance",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_ce4a8e86ee": {
+    "topic": "Gujarat Medical Student Attempts Suicide Over Ragging, 5 'Seniors' Suspended",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_7381a0687f": {
+    "topic": "Arrested Jaish Terrorist Sent Vadodara Airbase Visuals To ISI, Wanted To Go To Pakistan",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_66446738ca": {
+    "topic": "As Delhi Chokes, Government Raps Officers Skipping Pollution Review Meetings",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_eda141c61e": {
+    "topic": "How BJP Got MK Stalin, Sharad Pawar On Board For Delimitation: The Inside Story",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_f5ee3d3b96": {
+    "topic": "Israel, US Military Integrate AI Into Cyber Defence Exercise For First Time",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_481248a143": {
+    "topic": "Denmark Seeks Deeper Defence, Tech And Green Cooperation with India",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_ac1f51c8a3": {
+    "topic": "10 Killed, 110 Injured In Explosion At School In Afghanistan",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_48e5965010": {
+    "topic": "'Blank cheque to destroy democracy': Rahul hits out at PM Modi over delimitation",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_887329abe1": {
+    "topic": "Honeytrap in Haryana gang war? India to tap Thai cops",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_6a71d04361": {
+    "topic": "Women are 49% of India, but only 14% of Parliament now",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_b2c2742245": {
+    "topic": "After SIR unity, the delimitation divide: How BJP punctured Cong’s oppn unity claims",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_b8607a232f": {
+    "topic": "NY man alleges brother took mom's home via fake deed; court bars suit vs lawyers",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_f9d8c123a9": {
+    "topic": "DMK, NCP-Sharad back govt; all 3 bills listed on Lok Sabha agenda for Monday",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_6264d0bc0f": {
+    "topic": "Amit Shah targets SP as he cites delimitation’s benefits for UP",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_e321e14549": {
+    "topic": "Spanish PhD student traps 7 clouded tiger cats, first to GPS-collar species",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_963210358c": {
+    "topic": "Australian lawyer saves client's A$33k deposit, then fired; wins nearly $50k",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_b84155bf66": {
+    "topic": "OpenAI files counter-claims against Apple, accuses it of stealing its technology",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_017ba42da4": {
+    "topic": "1915 Victorian railway cottage bought for A$65k, restored and listed for $369k",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_5fbcab9eda": {
+    "topic": "Bill leaves job of delimiting PoK seats in J&amp;K assembly to Election Commission",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_2b605fd1d4": {
+    "topic": "Turkey flags security concerns at UNSC over possible sale of BrahMos to Cyprus",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_bac06af93d": {
+    "topic": "Congress’s vote theft cry a ruse to undermine democracy, says Rajnath Singh",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_05d9c9734d": {
+    "topic": "Kashmiri man drowns while trying to ford Kishanganga river to cross LoC",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_278d2fd337": {
+    "topic": "Omar announces NLU headquarters in Budgam, campus in Jammu; faces backlash",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 2,
+    "highest_trend_score": 78,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 2
+      }
+    ]
+  },
+  "cluster_406091a177": {
+    "topic": "Texas man says police jailed him 30 days over name mix-up; court dismisses case",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_1c206441f5": {
+    "topic": "Woman, 47, sues Italian model, 32, claiming he broke exclusive fertility deal",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_9e40335e77": {
+    "topic": "BJP slaps ‘anti-women’ label on Rahul Gandhi, Congress",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_16ba7c0bfe": {
+    "topic": "Will follow INDIA bloc on delimitation Bills: National Conference MP",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_580fb7af46": {
+    "topic": "Adopt zero-tolerance towards crime, corruption: Bihar CM tells State officials",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_66784cdab7": {
+    "topic": "MCC society in Keralam’s Kannur wins national award",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_f38da968a6": {
+    "topic": "Key accused in Chhattisgarh liquor scam arrested after deportation from UAE; sent to EOW custody",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_17167ecccd": {
+    "topic": "UNITE flags alleged job scam by Salem-based Stackly",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_4f8574405d": {
+    "topic": "Pungrain case: ED probes role of senior Punjab bureaucrat",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_4c28aac085": {
+    "topic": "Former village official sentenced to jail for accepting bribe",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_57fcd57993": {
+    "topic": "Bengal LoP post must go to Trinamool faction with majority MLA support: CM Adhikari",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_ec17e5d44a": {
+    "topic": "Prisoner allegedly attacked at Kannur Central Jail",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_6a8da427f1": {
+    "topic": "Over 900 old voter ID cards found abandoned in sack in Keralam’s Kozhikode",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_8e567a1332": {
+    "topic": "Environmental conditions could contribute to breast cancer risk: Annamalai",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_830538456c": {
+    "topic": "Farmers of T.N. and Karnataka should not be divided:  Vasan",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_64df5ffe54": {
+    "topic": "Nainar Nagenthran accuses political forces of using Thirupparankundram for ‘minority votes’",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_a26ae58bb6": {
+    "topic": "Traffic restrictions near BIEC for Diljit Dosanjh concert on Sunday",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_3f5b953652": {
+    "topic": "Right to protest: Many detained as demand grows to scrap Freedom Park restriction in Bengaluru",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_f126d9fae9": {
+    "topic": "Kidney awareness and screening programme conducted at Kakkalur",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_9f2a27b5aa": {
+    "topic": "AI stack to streamline legal governance, litigation management in Andhra Pradesh, says CM Naidu",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_3819af3bba": {
+    "topic": "NDSA team inspects safety at Polavaram project",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_0c6ff72fe7": {
+    "topic": "Road-rage robbery case cracked; gang involved in chain snatching, extortion and drug peddling busted",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_ebe55988c1": {
+    "topic": "83.5 lakh people to vote in second phase of panchayat polls in Andhra Pradesh today",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_1a56e5f5dc": {
+    "topic": "Auto drivers stage protest seeking financial aid",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_432f9dd2f1": {
+    "topic": "Digital services have made India a global leader in telecom, says CGCA official",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_0f1f5e5b55": {
+    "topic": "Cigarettes worth ₹50 lakh stolen from APMC warehouse",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_d570aaeb6d": {
+    "topic": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_a3dde6cf0e": {
+    "topic": "Man held for theft; 654 g gold, ₹9.50 lakh cash recovered",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_50c24829a2": {
+    "topic": "1,468 polling stations set up for second phase of polls in NTR district",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_8c3eb122be": {
+    "topic": "Six arrested for conspiring to murder former Hyderabad Deputy Mayor Baba Fasiuddin",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_7e88ac07b8": {
+    "topic": "Six arrested in Ongole gold dacoity case",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_700272b798": {
+    "topic": "Chithra recalls encouragement extended by Telugu music lovers",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_a24459bf72": {
+    "topic": "The Thiruparankundram row | The lamp on the hill",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_8e8190d77b": {
+    "topic": "7 women among 8 killed after vehicle falls into 300-metre gorge in Uttarakhand",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_8728cd24a1": {
+    "topic": "BJP pushing India towards dictatorship, 850 figure will murder democracy, says Rahul Gandhi",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_e09b7cc9e4": {
+    "topic": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_36d9fd9ee7": {
+    "topic": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_918f2374d7": {
+    "topic": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_810750eef9": {
+    "topic": "More than 50 Labour MPs and peers call for new assisted dying legislation",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_8e67e5f1fa": {
+    "topic": "Jury directions on rape myths should always be given, new guidance for England and Wales says",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_b5c239c543": {
+    "topic": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_153bfbf3f9": {
+    "topic": "Pochettino's Man Utd in crisis after Brentford battering",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_1357dd8ff0": {
+    "topic": "England's inability to switch attack tracks exposed by savvy All Blacks",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_cfcedb07fb": {
+    "topic": "Longstaff scores twice as Leeds stay in hunt for Europe",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_e5711fc8d4": {
+    "topic": "Ipswich and Villa extend winless runs with draw",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_ddc46f29d3": {
+    "topic": "Iran reportedly used Starlink in military operations against U.S.",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_84da8c2624": {
+    "topic": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_80b8048383": {
+    "topic": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_48d5be7ec9": {
+    "topic": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_d068769eed": {
+    "topic": "A tech girlie’s Black Friday guide to fabulous nails",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_8298e33c3f": {
+    "topic": "People are pissed about Shrek 5’s new look",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_8f3781b213": {
+    "topic": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_391c97195f": {
+    "topic": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_d196343ee1": {
+    "topic": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_dd9aa5c323": {
+    "topic": "IND vs NZ, 2nd Test: India face uphill task after batting collapse",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_1a11f94b38": {
+    "topic": "Alaves Shock Real Madrid As Jude Bellingham Sent Off For Diving",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_0e760da24c": {
+    "topic": "Caitlin Clark Branded 'Regular’ By Markus Thomas As Former Eagles Player Refuses To Back Down",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_1f26c69734": {
+    "topic": "Victor Wembanyama Backs France to Beat Team USA at 2027 FIBA World Cup",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_3742b935d7": {
+    "topic": "Zach LaVine Reportedly Open to Buyout as Sacramento Kings Struggle Through Disastrous Start",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_433863ffd8": {
+    "topic": "Manchester United Thrashed 4-0 By Brentford In Mauricio Pochettino's First Home Match In Charge",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_81ae2012e8": {
+    "topic": "Fans Question Candace Parker’s Commentary After Spurs Beat Lakers as Victor Wembanyama Moment Draws Attention",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_af3649ebf1": {
+    "topic": "Cutter Gauthier Chases NHL History As Sidney Crosby Faces Gavin McKenna For The First Time",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_ead9bf0032": {
+    "topic": "Shaquille O’Neal Fires Back at Fan Over Kenny Smith’s LeBron James Take",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_b096dbe32c": {
+    "topic": "NHL Injury Update: David Pastrnak Awaits Tests, Chris Tanev, Elias Pettersson Hit IR And More",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_9e5482fced": {
+    "topic": "New Zealand pacers run riot as India stumble on second day",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_0a11074b43": {
+    "topic": "O'Rourke returns to New Zealand Test squad for Australia tour",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 53,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 2
+      }
+    ]
+  },
+  "cluster_cd5fb0c583": {
+    "topic": "Russell beats champion Antonelli to Qatar pole",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_2b437e370f": {
+    "topic": "Watch Saturday's Scottish Premiership highlights",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_b35c1838e4": {
+    "topic": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_66b952072c": {
+    "topic": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_1692cede63": {
+    "topic": "Humphries knocked out of Players Championship",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_f0908d77f1": {
+    "topic": "From jeers to European dreams - how Farke transformed Leeds",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_7db276c082": {
+    "topic": "Wales create ‘own buzz’ in front of empty seats",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_ae47c95d30": {
+    "topic": "New Zealand produce fine display to dispatch sloppy England",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_eb0d752486": {
+    "topic": "All Blacks take revenge on untidy England in Twickenham rain",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_c25c5a0380": {
+    "topic": "Botham breaks world Test match tackle record",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_371b9bd761": {
+    "topic": "Selby, Williams & Wilson progress at UK Championship",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_e9c787045f": {
+    "topic": "Lens striker Sima scores five goals in 38 minutes",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_c326934b60": {
+    "topic": "Slaughtneil 'dug deep into their souls' for victory",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_405a7408d0": {
+    "topic": "Meet Lexie Shoaibi, actress behind GTA 6's Mandy, spent 10 days on the game",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_9b3ecf2789": {
+    "topic": "Meet Manni L. Perez, actress who spent a decade bringing GTA 6's Lucia to life",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_52ac94d452": {
+    "topic": "Tiffany was a millionaire at 16; bought Chuck Norris' $1.2 million home at 18",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_1c01562107": {
+    "topic": "Danny Trejo Says He Tried to Exit Daily Wire’s Pro-ICE Film ‘Pawn Shop’ But Was Told They’d ‘Sue the Hell Out of Me’",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_708acd4e8f": {
+    "topic": "Marrakech Awards: Cameroonian Drama ‘House of the Wind’ Takes the Festival’s Top Prize, Winning the Etoile d’Or",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_0ed64919d6": {
+    "topic": "Kelly Osbourne Reflects on Body-Shaming After Father Ozzy’s Death: ‘I’ve Never Been Treated So Cruelly in My Life’",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_af04094fe1": {
+    "topic": "Marrakech Film Festival’s Melita Toscan du Plantier on Defying Geopolitical Turmoil and Embracing a New Generation of Filmmakers and Audiences",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_d6202731b7": {
+    "topic": "Rob Lowe Claims ‘The Hotel New Hampshire’ Director Tony Richardson Encouraged the Cast to ‘Have Sex With Each Other’: ‘It Was a Different World’",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_11f17a4637": {
+    "topic": "‘Cliff Booth’ Costume Designer Trish Summerville on Lauren Hutton Inspiring Elizabeth Debicki’s ’70s Look, and Why She Needed 68 Duplicates for One Brad Pitt Shirt",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_5a179f39b3": {
+    "topic": "Strong Earthquake Rattles Los Angeles Area",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_6ec5adebed": {
+    "topic": "40 True-Crime Series to Binge Right Now",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_92c3a06149": {
+    "topic": "Macy’s Thanksgiving Day Parade 2026 Returns After Historic Weather Delay: Dolly Parton Tribute, Paddington Bear and More Highlights",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 53,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 2
+      }
+    ]
+  },
+  "cluster_f95bd5bb34": {
+    "topic": "Gordon Ramsay-Backed HexClad Cookware Hosts Biggest Sale of the Year for Black Friday",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
+        "mentions": 1
+      }
+    ]
+  },
+  "cluster_b5b2452eaa": {
+    "topic": "Anime Legend Masaaki Yuasa Talks Time-Bending Take on Banana Yoshimoto Novel in ‘Daisy’s Life’ (Exclusive)",
+    "first_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "last_seen_at": "2026-11-28T22:59:00.162906+00:00",
+    "source_count": 1,
+    "highest_trend_score": 50,
+    "velocity": 0.0,
+    "mention_history": [
+      {
+        "timestamp": "2026-11-28T22:59:00.162906+00:00",
         "mentions": 1
       }
     ]
