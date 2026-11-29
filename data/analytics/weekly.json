@@ -268,5 +268,23 @@
       "SPORTS": 9,
       "ENTERTAINMENT": 0
     }
+  },
+  "2026-W49": {
+    "week": "2026-W49",
+    "days_count": 1,
+    "total_posts_published": 3,
+    "total_articles_collected": 333,
+    "total_duplicates_removed": 74,
+    "total_ai_processed": 43,
+    "total_breaking_posts": 0,
+    "total_failed_posts": 0,
+    "total_retries": 0,
+    "avg_posts_per_day": 3.0,
+    "category_totals": {
+      "NEWS": 2,
+      "TECHNOLOGY": 0,
+      "SPORTS": 1,
+      "ENTERTAINMENT": 0
+    }
   }
 }
