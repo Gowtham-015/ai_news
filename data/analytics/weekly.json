@@ -271,19 +271,19 @@
   },
   "2026-W49": {
     "week": "2026-W49",
-    "days_count": 1,
-    "total_posts_published": 8,
-    "total_articles_collected": 1023,
-    "total_duplicates_removed": 236,
-    "total_ai_processed": 129,
+    "days_count": 2,
+    "total_posts_published": 11,
+    "total_articles_collected": 1384,
+    "total_duplicates_removed": 323,
+    "total_ai_processed": 155,
     "total_breaking_posts": 0,
     "total_failed_posts": 0,
     "total_retries": 0,
-    "avg_posts_per_day": 8.0,
+    "avg_posts_per_day": 5.5,
     "category_totals": {
-      "NEWS": 6,
+      "NEWS": 8,
       "TECHNOLOGY": 0,
-      "SPORTS": 2,
+      "SPORTS": 3,
       "ENTERTAINMENT": 0
     }
   }
