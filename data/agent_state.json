@@ -1,9 +1,9 @@
 {
   "status": "idle",
   "started_at": "2026-08-19 07:15:58",
-  "last_collection_at": "2026-12-02 22:09:25",
-  "next_collection_at": "2026-12-02 22:41:58",
-  "last_successful_collection_at": "2026-12-02 22:09:25",
+  "last_collection_at": "2026-12-03 23:59:22",
+  "next_collection_at": "2026-12-04 00:32:18",
+  "last_successful_collection_at": "2026-12-03 23:59:22",
   "queue_size": 6,
   "published_count": 16,
   "articles_collected_total": 0,
@@ -19,6 +19,6 @@
     "ENTERTAINMENT": 0
   },
   "last_error": null,
-  "candidates_last_cycle": 348,
-  "top_story_score": 85.2
+  "candidates_last_cycle": 358,
+  "top_story_score": 68.5
 }
