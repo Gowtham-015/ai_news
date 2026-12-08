@@ -1,170 +1,4 @@
 {
-  "2026-09-08": {
-    "date": "2026-09-08",
-    "articles_collected": 2011,
-    "articles_rejected": 543,
-    "duplicates_removed": 543,
-    "unique_articles": 1468,
-    "stories_clustered": 1434,
-    "stories_ranked": 1434,
-    "ai_processed": 187,
-    "ai_successful": 0,
-    "ai_failed": 0,
-    "ai_retries": 0,
-    "ai_filtered_before": 1247,
-    "posts_generated": 187,
-    "posts_scheduled": 99,
-    "posts_published": 12,
-    "posts_failed": 0,
-    "post_retries": 0,
-    "permanently_failed": 0,
-    "photo_posts": 6,
-    "text_only_posts": 6,
-    "markup_fallbacks": 0,
-    "breaking_posts": 0,
-    "high_priority_posts": 9,
-    "normal_priority_posts": 3,
-    "low_priority_posts": 0,
-    "lifecycle_new": 1301,
-    "lifecycle_developing": 112,
-    "lifecycle_trending": 4,
-    "lifecycle_resolved": 17,
-    "meaningful_followups": 3,
-    "rejected_followups": 126,
-    "queue_size_end": 120,
-    "peak_queue_size": 120,
-    "last_successful_collection": "2026-09-08 20:54:05",
-    "last_successful_publication": "2026-09-08 20:54:10",
-    "durations_seconds": {
-      "collection": 585.86,
-      "deduplication": 6.9399999999999995,
-      "clustering": 0.4,
-      "ai": 10.1,
-      "ranking": 0.11,
-      "queue": 0.18,
-      "publishing": 0.0,
-      "total_pipeline": 645.11
-    },
-    "category_stats": {
-      "NEWS": {
-        "collected": 941,
-        "rejected": 0,
-        "published": 10,
-        "failed": 0,
-        "breaking": 0,
-        "high": 8,
-        "normal": 2,
-        "low": 0
-      },
-      "TECHNOLOGY": {
-        "collected": 198,
-        "rejected": 0,
-        "published": 1,
-        "failed": 0,
-        "breaking": 0,
-        "high": 0,
-        "normal": 1,
-        "low": 0
-      },
-      "SPORTS": {
-        "collected": 632,
-        "rejected": 0,
-        "published": 1,
-        "failed": 0,
-        "breaking": 0,
-        "high": 1,
-        "normal": 0,
-        "low": 0
-      },
-      "ENTERTAINMENT": {
-        "collected": 240,
-        "rejected": 0,
-        "published": 0,
-        "failed": 0,
-        "breaking": 0,
-        "high": 0,
-        "normal": 0,
-        "low": 0
-      }
-    },
-    "source_stats": {
-      "NDTV News": {
-        "collected": 119,
-        "accepted": 24,
-        "published": 0
-      },
-      "Times of India": {
-        "collected": 269,
-        "accepted": 34,
-        "published": 0
-      },
-      "The Hindu": {
-        "collected": 360,
-        "accepted": 67,
-        "published": 2
-      },
-      "BBC News": {
-        "collected": 193,
-        "accepted": 17,
-        "published": 2
-      },
-      "Economic Times Tech": {
-        "collected": 61,
-        "accepted": 4,
-        "published": 0
-      },
-      "TechCrunch": {
-        "collected": 29,
-        "accepted": 4,
-        "published": 1
-      },
-      "Wired": {
-        "collected": 65,
-        "accepted": 1,
-        "published": 0
-      },
-      "The Verge": {
-        "collected": 43,
-        "accepted": 1,
-        "published": 0
-      },
-      "TOI Sports": {
-        "collected": 120,
-        "accepted": 2,
-        "published": 0
-      },
-      "NDTV Sports": {
-        "collected": 120,
-        "accepted": 11,
-        "published": 0
-      },
-      "ESPN Cricinfo": {
-        "collected": 146,
-        "accepted": 4,
-        "published": 0
-      },
-      "BBC Sport": {
-        "collected": 246,
-        "accepted": 4,
-        "published": 1
-      },
-      "Times of India Entertainment": {
-        "collected": 120,
-        "accepted": 1,
-        "published": 0
-      },
-      "Variety": {
-        "collected": 60,
-        "accepted": 11,
-        "published": 0
-      },
-      "Hollywood Reporter": {
-        "collected": 60,
-        "accepted": 2,
-        "published": 0
-      }
-    }
-  },
   "2026-09-09": {
     "date": "2026-09-09",
     "articles_collected": 2465,
@@ -14930,6 +14764,172 @@
       "Economic Times Tech": {
         "collected": 15,
         "accepted": 3,
+        "published": 0
+      }
+    }
+  },
+  "2026-12-08": {
+    "date": "2026-12-08",
+    "articles_collected": 338,
+    "articles_rejected": 52,
+    "duplicates_removed": 52,
+    "unique_articles": 286,
+    "stories_clustered": 274,
+    "stories_ranked": 274,
+    "ai_processed": 48,
+    "ai_successful": 0,
+    "ai_failed": 0,
+    "ai_retries": 0,
+    "ai_filtered_before": 226,
+    "posts_generated": 48,
+    "posts_scheduled": 20,
+    "posts_published": 3,
+    "posts_failed": 0,
+    "post_retries": 0,
+    "permanently_failed": 0,
+    "photo_posts": 1,
+    "text_only_posts": 2,
+    "markup_fallbacks": 0,
+    "breaking_posts": 0,
+    "high_priority_posts": 3,
+    "normal_priority_posts": 0,
+    "low_priority_posts": 0,
+    "lifecycle_new": 267,
+    "lifecycle_developing": 6,
+    "lifecycle_trending": 0,
+    "lifecycle_resolved": 1,
+    "meaningful_followups": 0,
+    "rejected_followups": 7,
+    "queue_size_end": 120,
+    "peak_queue_size": 120,
+    "last_successful_collection": "2026-12-08 10:53:14",
+    "last_successful_publication": "2026-12-08 10:53:18",
+    "durations_seconds": {
+      "collection": 73.15,
+      "deduplication": 1.61,
+      "clustering": 0.12,
+      "ai": 20.99,
+      "ranking": 0.03,
+      "queue": 0.06,
+      "publishing": 0.0,
+      "total_pipeline": 195.67
+    },
+    "category_stats": {
+      "NEWS": {
+        "collected": 158,
+        "rejected": 0,
+        "published": 3,
+        "failed": 0,
+        "breaking": 0,
+        "high": 3,
+        "normal": 0,
+        "low": 0
+      },
+      "TECHNOLOGY": {
+        "collected": 44,
+        "rejected": 0,
+        "published": 0,
+        "failed": 0,
+        "breaking": 0,
+        "high": 0,
+        "normal": 0,
+        "low": 0
+      },
+      "SPORTS": {
+        "collected": 96,
+        "rejected": 0,
+        "published": 0,
+        "failed": 0,
+        "breaking": 0,
+        "high": 0,
+        "normal": 0,
+        "low": 0
+      },
+      "ENTERTAINMENT": {
+        "collected": 40,
+        "rejected": 0,
+        "published": 0,
+        "failed": 0,
+        "breaking": 0,
+        "high": 0,
+        "normal": 0,
+        "low": 0
+      }
+    },
+    "source_stats": {
+      "NDTV News": {
+        "collected": 20,
+        "accepted": 8,
+        "published": 0
+      },
+      "Times of India": {
+        "collected": 45,
+        "accepted": 17,
+        "published": 1
+      },
+      "The Hindu": {
+        "collected": 60,
+        "accepted": 9,
+        "published": 0
+      },
+      "BBC News": {
+        "collected": 33,
+        "accepted": 2,
+        "published": 0
+      },
+      "Economic Times Tech": {
+        "collected": 6,
+        "accepted": 2,
+        "published": 0
+      },
+      "TechCrunch": {
+        "collected": 17,
+        "accepted": 0,
+        "published": 0
+      },
+      "Wired": {
+        "collected": 11,
+        "accepted": 0,
+        "published": 0
+      },
+      "The Verge": {
+        "collected": 10,
+        "accepted": 0,
+        "published": 0
+      },
+      "TOI Sports": {
+        "collected": 20,
+        "accepted": 0,
+        "published": 0
+      },
+      "NDTV Sports": {
+        "collected": 20,
+        "accepted": 5,
+        "published": 0
+      },
+      "ESPN Cricinfo": {
+        "collected": 14,
+        "accepted": 2,
+        "published": 0
+      },
+      "BBC Sport": {
+        "collected": 42,
+        "accepted": 1,
+        "published": 0
+      },
+      "Times of India Entertainment": {
+        "collected": 20,
+        "accepted": 1,
+        "published": 0
+      },
+      "Variety": {
+        "collected": 10,
+        "accepted": 0,
+        "published": 0
+      },
+      "Hollywood Reporter": {
+        "collected": 10,
+        "accepted": 1,
         "published": 0
       }
     }
