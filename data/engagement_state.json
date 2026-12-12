@@ -1,12 +1,12 @@
 {
   "enabled": true,
-  "polls_today_count": 1,
-  "engagement_today_count": 2,
-  "last_engagement_date": "2026-12-11",
+  "polls_today_count": 0,
+  "engagement_today_count": 1,
+  "last_engagement_date": "2026-12-12",
   "last_poll_at": "2026-12-11T03:56:14.110199+05:30",
-  "last_engagement_at": "2026-12-11T17:15:23.962798+05:30",
+  "last_engagement_at": "2026-12-12T10:05:03.322695+05:30",
   "polls_rejected_count": 50,
-  "cta_index": 4,
+  "cta_index": 5,
   "max_polls_per_day": 3,
   "max_engagement_per_day": 4
 }
